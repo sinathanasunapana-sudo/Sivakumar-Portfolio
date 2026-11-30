@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SivaKumar S - Computer Science Engineering Student Portfolio | Web Developer | Coimbatore, India" />
+  <meta name="keywords" content="SivaKumar, Portfolio, Computer Science, Web Developer, Coimbatore, India" />
+  <meta name="author" content="SivaKumar S" />
+  <title>SivaKumar S | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== PRELOADER ========== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">SivaKumar<span>.</span></div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="nav-logo">SivaKumar<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero section" id="home">
+    <!-- Background particles -->
+    <div class="hero-particles" id="particles"></div>
+    <!-- Glow orbs -->
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="container hero-container">
+      <!-- Left Content -->
+      <div class="hero-content" data-reveal="left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Available for opportunities</span>
+        </div>
+
+        <p class="hero-subtitle">Computer Science Engineering Student</p>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="accent" id="typingName">SivaKumar</span>
+        </h1>
+
+        <p class="hero-location">
+          <i class='bx bx-map-pin'></i> From Coimbatore, India
+        </p>
+
+        <p class="hero-description">
+          Passionate about technology &amp; building innovative digital solutions. 
+          Turning ideas into reality through clean code and creative design.
+        </p>
+
+        <div class="hero-typing">
+          I build <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">
+            <span>About Me</span>
+            <i class='bx bx-user'></i>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>Contact Me</span>
+            <i class='bx bx-send'></i>
+          </a>
+        </div>
+
+        <!-- Social links in hero -->
+        <div class="hero-socials">
+          <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class='bx bxl-github'></i>
+          </a>
+          <a href="https://www.linkedin.com/in/siva-kumar-s-undefined-16705543b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+          <a href="https://www.instagram.com/siv4__13" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class='bx bxl-instagram'></i>
+          </a>
+          <a href="mailto:sivakumar130207@gmail.com" aria-label="Email">
+            <i class='bx bx-envelope'></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Profile Photo -->
+      <div class="hero-image" data-reveal="right">
+        <div class="hero-img-wrapper">
+
+          <!-- Rotating dashed ring (outermost) -->
+          <div class="photo-ring photo-ring--spin-cw"></div>
+          <!-- Static dotted ring -->
+          <div class="photo-ring photo-ring--static"></div>
+          <!-- Inner glow halo -->
+          <div class="photo-ring photo-ring--glow-ring"></div>
+
+          <!-- Ambient pink glow behind photo -->
+          <div class="photo-ambient-glow"></div>
+
+          <!-- THE PHOTO — premium circular crop, pink border, glow -->
+          <div class="photo-circle-frame">
+            <img
+              src="assets/images/profile.jpg"
+              alt="SivaKumar S — Computer Science Engineering Student, Coimbatore"
+              class="hero-photo"
+              loading="eager"
+              decoding="async"
+              draggable="false"
+            />
+            <!-- Inner pink shimmer overlay (does NOT touch face) -->
+            <div class="photo-shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- Corner accent dots -->
+          <div class="photo-dot photo-dot--tl" aria-hidden="true"></div>
+          <div class="photo-dot photo-dot--tr" aria-hidden="true"></div>
+          <div class="photo-dot photo-dot--bl" aria-hidden="true"></div>
+          <div class="photo-dot photo-dot--br" aria-hidden="true"></div>
+
+          <!-- Floating badges -->
+          <div class="float-badge float-badge-1">
+            <i class='bx bx-code-alt'></i>
+            <span>CSE Student</span>
+          </div>
+          <div class="float-badge float-badge-2">
+            <i class='bx bx-star'></i>
+            <span>2nd Year</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">Get to Know Me</p>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Image with info cards -->
+        <div class="about-image-col" data-reveal="left">
+          <div class="about-img-wrapper">
+            <img src="assets/images/profile.jpg" alt="SivaKumar S" class="about-photo" />
+            <div class="about-img-overlay"></div>
+            <!-- Info floating cards -->
+            <div class="about-info-card card-top">
+              <i class='bx bx-graduation'></i>
+              <div>
+                <strong>Sri Shakthi Institute</strong>
+                <small>of Engineering & Technology</small>
+              </div>
+            </div>
+            <div class="about-info-card card-bottom">
+              <i class='bx bx-map'></i>
+              <div>
+                <strong>Coimbatore</strong>
+                <small>Ondipudur, India</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Info -->
+        <div class="about-content" data-reveal="right">
+          <h3 class="about-greeting">Hello! I'm <span class="accent">SivaKumar S</span> 👋</h3>
+
+          <p class="about-bio">
+            Hi! I'm SivaKumar, a Computer Science Engineering student from Coimbatore, Ondipudur. 
+            I am passionate about technology, programming, and building innovative digital solutions. 
+            I enjoy learning new technologies and developing creative websites, applications, and software projects. 
+            I am continuously improving my technical skills and exploring new opportunities in the IT industry.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <div class="detail-icon"><i class='bx bx-graduation'></i></div>
+              <div class="detail-text">
+                <span class="detail-label">Degree</span>
+                <span class="detail-value">Bachelor of Engineering (B.E.) — CSE</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon"><i class='bx bx-buildings'></i></div>
+              <div class="detail-text">
+                <span class="detail-label">College</span>
+                <span class="detail-value">Sri Shakthi Institute of Engineering and Technology</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon"><i class='bx bx-calendar'></i></div>
+              <div class="detail-text">
+                <span class="detail-label">Year</span>
+                <span class="detail-value">2nd Year (II)</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon"><i class='bx bx-map-pin'></i></div>
+              <div class="detail-text">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Coimbatore, Ondipudur, India</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon"><i class='bx bx-envelope'></i></div>
+              <div class="detail-text">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">sivakumar130207@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num accent">4+</span>
+              <span class="stat-label">Tech Skills</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num accent">1+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num accent">2nd</span>
+              <span class="stat-label">Year</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            <span>Let's Connect</span>
+            <i class='bx bx-link-external'></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <!-- Background glow -->
+    <div class="skills-bg-glow"></div>
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Technologies and tools I work with to build amazing digital experiences.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- HTML -->
+        <div class="skill-card" data-reveal="up" data-delay="0">
+          <div class="skill-card-inner">
+            <div class="skill-icon-wrap skill-html">
+              <svg viewBox="0 0 128 128" width="48" height="48">
+                <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+                <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+                <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/>
+                <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.336-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">HyperText Markup Language — building the structure and semantic backbone of modern web pages.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label">
+                <span>Proficiency</span>
+                <span class="skill-percent" data-percent="85">0%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span>Semantic HTML5</span>
+              <span>Forms</span>
+              <span>Accessibility</span>
+            </div>
+          </div>
+          <div class="skill-card-glow"></div>
+        </div>
+
+        <!-- CSS -->
+        <div class="skill-card" data-reveal="up" data-delay="100">
+          <div class="skill-card-inner">
+            <div class="skill-icon-wrap skill-css">
+              <svg viewBox="0 0 128 128" width="48" height="48">
+                <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/>
+                <path fill="#33A9DC" d="M64.001 117.025l36.559-10.137 8.601-96.354h-45.16v106.491z"/>
+                <path fill="#fff" d="M64.001 51.429H45.969l-1.258-14.065H64.001V23.371H29.805l.332 3.711 3.4 38.114h30.464V51.429z"/>
+                <path fill="#fff" d="M64.001 92.062l-.064.018-15.542-4.202-.993-11.137H33.07l1.955 21.903 28.896 8.012.08-.022V92.062z"/>
+                <path fill="#EBEBEB" d="M63.966 51.429v13.993h16.947l-1.597 17.849-15.35 4.143v14.319l28.206-7.82.207-2.325 3.234-36.233.336-3.696h-31.983zm0-28.058v13.992h33.244l.276-3.092.628-6.978.329-3.922H63.966z"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">Cascading Style Sheets — crafting beautiful, responsive, and animated user interfaces.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label">
+                <span>Proficiency</span>
+                <span class="skill-percent" data-percent="80">0%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span>Flexbox</span>
+              <span>Grid</span>
+              <span>Animations</span>
+            </div>
+          </div>
+          <div class="skill-card-glow"></div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card" data-reveal="up" data-delay="200">
+          <div class="skill-card-inner">
+            <div class="skill-icon-wrap skill-js">
+              <svg viewBox="0 0 128 128" width="48" height="48">
+                <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"/>
+                <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.653.661 3.98-2.964 7.890-8.009 8.447-5.574.906-8.859-1.667-11.573-6.079l-9.579 5.498c1.146 2.439 2.071 3.463 3.927 5.283 8.861 8.327 30.6 7.994 34.95-5.713.153-.453 1.149-3.254.059-9.137zm-72.085-0.217c-1.428-3.783-5.188-6.605-9.223-9.274l-.069-.046c3.252-5.37 10.126-5.906 15.527-3.781 1.49.766 2.948 2.237 3.973 4.724l9.08-5.891c-2.355-5.879-7.504-10.113-14.985-11.396-5.736-.952-11.785.191-16.388 3.572-5.616 3.713-7.882 10.179-7.085 16.286.804 6.164 4.983 10.773 10.773 13.988l.079.046c3.558 1.877 7.264 3.618 10.014 7.021.961 1.333 1.332 3.071 1.013 4.760-.519 2.665-3.047 4.701-6.064 4.966-3.772.287-6.498-1.951-8.628-4.629l-8.819 5.142c2.355 4.771 6.641 8.327 11.785 9.751 5.713 1.571 12.284.526 16.956-3.117 4.546-3.571 7.009-9.56 6.148-14.797-.952-5.878-4.831-10.189-9.577-13.136-.05-.031-.099-.061-.149-.09z"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Dynamic scripting language — adding interactivity, logic, and dynamic behaviour to web applications.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label">
+                <span>Proficiency</span>
+                <span class="skill-percent" data-percent="75">0%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span>DOM</span>
+              <span>ES6+</span>
+              <span>APIs</span>
+            </div>
+          </div>
+          <div class="skill-card-glow"></div>
+        </div>
+
+        <!-- Java -->
+        <div class="skill-card" data-reveal="up" data-delay="300">
+          <div class="skill-card-inner">
+            <div class="skill-icon-wrap skill-java">
+              <svg viewBox="0 0 128 128" width="48" height="48">
+                <path fill="#0074BD" d="M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.873 3.351-24.439 10.47-55.308-.607-36.115-5.969zM44.629 84.455s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z"/>
+                <path fill="#EA2D2E" d="M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.792 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z"/>
+                <path fill="#0074BD" d="M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.094.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.953-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM49.912 70.294s-22.686 5.389-8.033 7.348c6.188.828 18.518.638 30.011-.326 9.39-.789 18.813-2.474 18.813-2.474s-3.308 1.419-5.704 3.053c-23.042 6.061-67.544 3.238-54.731-2.958 10.832-5.239 19.644-4.643 19.644-4.643zM90.609 93.041c23.421-12.167 12.591-23.86 5.032-22.285-1.848.385-2.677.72-2.677.72s.688-1.079 2-1.543c14.953-5.255 26.451 15.503-4.823 23.725 0-.002.359-.327.468-.617z"/>
+                <path fill="#EA2D2E" d="M76.491 1.587S89.459 14.563 64.188 34.51c-20.266 16.006-4.621 25.13-.007 35.559-11.831-10.673-20.509-20.07-14.688-28.815C58.041 28.42 81.722 22.195 76.491 1.587z"/>
+                <path fill="#0074BD" d="M52.214 126.021c22.476 1.437 57-.8 57.817-11.436 0 0-1.571 4.032-18.577 7.231-19.186 3.612-42.854 3.191-56.887.874 0 .001 2.875 2.381 17.647 3.331z"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">Object-oriented programming language — building robust, scalable, and platform-independent applications.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label">
+                <span>Proficiency</span>
+                <span class="skill-percent" data-percent="70">0%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span>OOP</span>
+              <span>Data Structures</span>
+              <span>Logic</span>
+            </div>
+          </div>
+          <div class="skill-card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE / FRESHER SECTION ========== -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">My Journey</p>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="fresher-wrapper" data-reveal="up">
+        <div class="fresher-card">
+          <div class="fresher-icon">
+            <i class='bx bx-rocket'></i>
+          </div>
+          <div class="fresher-badge">
+            <i class='bx bx-star'></i> FRESHER
+          </div>
+          <h3 class="fresher-title">Starting My Professional Journey</h3>
+          <p class="fresher-desc">
+            I am a passionate fresher currently pursuing my B.E. in Computer Science Engineering. 
+            Though I am at the beginning of my professional career, I am actively building projects, 
+            developing my skills, and exploring opportunities in the IT industry. 
+            Every day is a step closer to becoming a skilled developer!
+          </p>
+          <div class="fresher-highlights">
+            <div class="fresher-point">
+              <i class='bx bx-check-circle'></i>
+              <span>Strong academic foundation in CS fundamentals</span>
+            </div>
+            <div class="fresher-point">
+              <i class='bx bx-check-circle'></i>
+              <span>Hands-on project experience through personal builds</span>
+            </div>
+            <div class="fresher-point">
+              <i class='bx bx-check-circle'></i>
+              <span>Eager to learn, adapt, and grow professionally</span>
+            </div>
+            <div class="fresher-point">
+              <i class='bx bx-check-circle'></i>
+              <span>Open to internships and entry-level opportunities</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <span>Hire Me</span>
+            <i class='bx bx-send'></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">What I Offer</p>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">I offer a range of digital development services to bring your ideas to life.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Web Development -->
+        <div class="service-card" data-reveal="up" data-delay="0">
+          <div class="service-icon-wrap">
+            <i class='bx bx-code-block'></i>
+          </div>
+          <div class="service-num">01</div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">
+            Crafting modern, responsive, and high-performance websites using HTML, CSS, and JavaScript. 
+            I build clean user interfaces with smooth animations and intuitive user experiences across all devices.
+          </p>
+          <ul class="service-features">
+            <li><i class='bx bx-right-arrow-alt'></i> Responsive Design</li>
+            <li><i class='bx bx-right-arrow-alt'></i> Modern UI/UX</li>
+            <li><i class='bx bx-right-arrow-alt'></i> Performance Optimized</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+        <!-- App Development -->
+        <div class="service-card service-card-featured" data-reveal="up" data-delay="150">
+          <div class="service-icon-wrap">
+            <i class='bx bx-mobile-alt'></i>
+          </div>
+          <div class="service-num">02</div>
+          <h3 class="service-title">App Development</h3>
+          <p class="service-desc">
+            Developing functional and user-friendly applications with a focus on clean architecture and 
+            intuitive interfaces. Building apps that solve real-world problems with elegant solutions.
+          </p>
+          <ul class="service-features">
+            <li><i class='bx bx-right-arrow-alt'></i> Clean Architecture</li>
+            <li><i class='bx bx-right-arrow-alt'></i> User-Friendly Design</li>
+            <li><i class='bx bx-right-arrow-alt'></i> Problem Solving</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+        <!-- Software Development -->
+        <div class="service-card" data-reveal="up" data-delay="300">
+          <div class="service-icon-wrap">
+            <i class='bx bx-chip'></i>
+          </div>
+          <div class="service-num">03</div>
+          <h3 class="service-title">Software Development</h3>
+          <p class="service-desc">
+            Building robust software solutions using Java and modern programming practices. 
+            Applying object-oriented principles to create scalable, maintainable, and efficient software systems.
+          </p>
+          <ul class="service-features">
+            <li><i class='bx bx-right-arrow-alt'></i> OOP Principles</li>
+            <li><i class='bx bx-right-arrow-alt'></i> Scalable Solutions</li>
+            <li><i class='bx bx-right-arrow-alt'></i> Clean Code</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO / PROJECTS SECTION ========== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">My Work</p>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Projects I have built to solve real-world problems.</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <!-- AI Resume Builder -->
+        <div class="project-card" data-reveal="up">
+          <div class="project-preview">
+            <!-- Project Visual Mockup -->
+            <div class="project-mockup">
+              <div class="mockup-browser">
+                <div class="mockup-bar">
+                  <span class="mockup-dot red"></span>
+                  <span class="mockup-dot yellow"></span>
+                  <span class="mockup-dot green"></span>
+                  <div class="mockup-url">AI Resume Builder</div>
+                </div>
+                <div class="mockup-screen">
+                  <div class="mockup-content">
+                    <div class="mockup-header">
+                      <div class="mockup-logo-line"></div>
+                      <div class="mockup-nav-lines">
+                        <div></div><div></div><div></div>
+                      </div>
+                    </div>
+                    <div class="mockup-hero-area">
+                      <div class="mockup-ai-icon">
+                        <i class='bx bx-brain'></i>
+                      </div>
+                      <div class="mockup-title-block">
+                        <div class="mockup-line long accent-line"></div>
+                        <div class="mockup-line medium"></div>
+                        <div class="mockup-line short"></div>
+                      </div>
+                    </div>
+                    <div class="mockup-cards-row">
+                      <div class="mockup-mini-card"></div>
+                      <div class="mockup-mini-card"></div>
+                      <div class="mockup-mini-card"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-preview-overlay">
+              <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" class="preview-link" aria-label="View on GitHub">
+                <i class='bx bx-link-external'></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">AI</span>
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">Tool</span>
+            </div>
+            <h3 class="project-title">AI Resume Builder</h3>
+            <p class="project-desc">
+              An intelligent resume building application that leverages AI to help users create professional, 
+              tailored resumes. The tool assists in generating structured resume content and formatting, 
+              making job applications more efficient and effective.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <i class='bx bxl-github'></i>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- More projects coming soon -->
+      <div class="portfolio-cta" data-reveal="up">
+        <p>More projects coming soon...</p>
+        <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          <i class='bx bxl-github'></i>
+          <span>Visit GitHub Profile</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <!-- Background glow -->
+    <div class="contact-bg-glow"></div>
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Have a project in mind or want to connect? I'd love to hear from you!</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: Contact Info -->
+        <div class="contact-info-col" data-reveal="left">
+          <h3 class="contact-info-title">Let's Talk</h3>
+          <p class="contact-info-desc">
+            I'm currently open to internships and collaborations. 
+            Whether you have a question, a project idea, or just want to say hi — my inbox is always open!
+          </p>
+
+          <div class="contact-items">
+            <a href="mailto:sivakumar130207@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <i class='bx bx-envelope'></i>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">sivakumar130207@gmail.com</span>
+              </div>
+              <i class='bx bx-right-arrow-alt contact-item-arrow'></i>
+            </a>
+
+            <a href="tel:+919944815543" class="contact-item">
+              <div class="contact-item-icon">
+                <i class='bx bx-phone'></i>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+91 9944815543</span>
+              </div>
+              <i class='bx bx-right-arrow-alt contact-item-arrow'></i>
+            </a>
+
+            <div class="contact-item no-link">
+              <div class="contact-item-icon">
+                <i class='bx bx-map-pin'></i>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Coimbatore, Ondipudur, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="contact-socials">
+            <p class="contact-socials-label">Find me on</p>
+            <div class="social-icons-row">
+              <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                <i class='bx bxl-github'></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/siva-kumar-s-undefined-16705543b" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                <i class='bx bxl-linkedin'></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://www.instagram.com/siv4__13" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                <i class='bx bxl-instagram'></i>
+                <span>Instagram</span>
+              </a>
+              <a href="mailto:sivakumar130207@gmail.com" class="social-icon" aria-label="Email">
+                <i class='bx bx-envelope'></i>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form-col" data-reveal="right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userName">Full Name</label>
+                <div class="input-wrap">
+                  <i class='bx bx-user input-icon'></i>
+                  <input 
+                    type="text" 
+                    id="userName" 
+                    name="user_name" 
+                    placeholder="Your full name" 
+                    required 
+                    autocomplete="name"
+                  />
+                </div>
+                <span class="field-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="userEmail">Email Address</label>
+                <div class="input-wrap">
+                  <i class='bx bx-envelope input-icon'></i>
+                  <input 
+                    type="email" 
+                    id="userEmail" 
+                    name="user_email" 
+                    placeholder="your@email.com" 
+                    required 
+                    autocomplete="email"
+                  />
+                </div>
+                <span class="field-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class='bx bx-edit input-icon'></i>
+                <input 
+                  type="text" 
+                  id="subject" 
+                  name="subject" 
+                  placeholder="What is this about?" 
+                  required
+                />
+              </div>
+              <span class="field-error" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class='bx bx-message-square-detail input-icon'></i>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  placeholder="Tell me about your project, idea, or just say hi..." 
+                  rows="6" 
+                  required
+                ></textarea>
+              </div>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <!-- Status messages -->
+            <div class="form-status" id="formStatus" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <i class='bx bx-send btn-icon'></i>
+              <div class="btn-loader" id="btnLoader">
+                <div class="loader-dot"></div>
+                <div class="loader-dot"></div>
+                <div class="loader-dot"></div>
+              </div>
+            </button>
+
+            <!-- EmailJS config notice -->
+            <p class="form-notice">
+              <i class='bx bx-info-circle'></i>
+              Configure EmailJS keys in <code>script.js</code> to activate this form.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo">SivaKumar<span>.</span></a>
+        <p class="footer-tagline">Computer Science Engineering Student — Building the Future, One Line at a Time.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/vichuvanath/sdoihfoisd.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="https://www.linkedin.com/in/siva-kumar-s-undefined-16705543b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+          <a href="https://www.instagram.com/siv4__13" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+          <a href="mailto:sivakumar130207@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 <span class="accent">SivaKumar S</span>. All rights reserved.</p>
+        <p>Made with <span class="accent">&#10084;</span> in Coimbatore, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class='bx bx-chevron-up'></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
